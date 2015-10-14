@@ -1,7 +1,7 @@
 # Table of Contents
 * [CIC Configuration](#cic-configuration)
-  * [Hootsuite Config](#hootsuite-config)
-  * [Hootsuite URLs](#hootsuite-urls)
+  * [Recursive Labs Config](#hootsuite-config)
+  * [Recursive Labs URLs](#hootsuite-urls)
 
 # CIC Configuration
 
